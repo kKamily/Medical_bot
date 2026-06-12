@@ -1,0 +1,6 @@
+aiogram==3.20.0
+SQLAlchemy
+openai
+requests
+python-dotenv
+asyncpg
